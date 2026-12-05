@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esquadrão das Cheirosas — Cupons e Promoções Diárias</title>
+    <meta name="description" content="Promoções diárias, cupons de descontos exclusivos da Avon, Natura, O Boticário e Eudora no Grupo VIP Esquadrão das Cheirosas.">
+
+    <script src="./tcss.css"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        avon: '#E5006D',
+                        natura: '#F47920',
+                        boticario: '#008B57',
+                        eudora: '#7A1FA2',
+                        whatsapp: '#25D366',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --pink-glow: rgba(236, 72, 153, 0.35);
+            --gold-glow: rgba(251, 191, 36, 0.4);
+        }
+
+        /* ============ FUNDO HERO ANIMADO E LEGANTE ============ */
+        .hero-glam-bg {
+            background:
+                radial-gradient(ellipse 60% 40% at 15% 15%, rgba(251, 191, 36, 0.22) 0%, transparent 60%),
+                radial-gradient(ellipse 50% 50% at 85% 20%, rgba(236, 72, 153, 0.18) 0%, transparent 60%),
+                radial-gradient(ellipse 80% 40% at 50% 100%, rgba(168, 85, 247, 0.10) 0%, transparent 60%),
+                linear-gradient(160deg, #fff8fb 0%, #fffbf3 50%, #fdf5fa 100%);
+            position: relative;
+            isolation: isolate;
+        }
+        .hero-glam-bg::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(circle at 20% 40%, rgba(236, 72, 153, 0.06) 0%, transparent 8%),
+                radial-gradient(circle at 70% 60%, rgba(251, 191, 36, 0.07) 0%, transparent 10%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* ============ TIPOGRAFIA FLUIDA ============ */
+        .text-fluid-h1 { font-size: clamp(1.85rem, 4.5vw + 0.4rem, 3.4rem); }
+        .text-fluid-h2 { font-size: clamp(1.5rem, 2.5vw + 0.6rem, 2.2rem); }
+        .text-fluid-body { font-size: clamp(0.9rem, 0.6vw + 0.75rem, 1.05rem); }
+
+        /* ============ TÍTULO COM GRADIENTE ANIMADO ============ */
+        .gradient-text {
+            background: linear-gradient(90deg, #E5006D 0%, #F43F5E 40%, #F59E0B 80%, #E5006D 100%);
+            background-size: 250% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 6s ease infinite;
+        }
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* ============ BARRA DO TOPO COM AUTO-HIDE ============ */
+        #top-bar {
+            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            will-change: transform;
+        }
+        #top-bar.is-hidden {
+            transform: translateY(-100%);
+        }
+
+        /* ============ PULSO SUAVE DO BOTÃO WHATSAPP ============ */
+        @keyframes softPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 12px 28px -8px rgba(37, 211, 102, 0.5), 0 0 0 0 rgba(37, 211, 102, 0.4); }
+            50% { transform: scale(1.015); box-shadow: 0 16px 34px -6px rgba(37, 211, 102, 0.65), 0 0 0 10px rgba(37, 211, 102, 0); }
+        }
+        .btn-whatsapp-pulse { animation: softPulse 2.6s infinite ease-in-out; }
+
+        /* ============ MOLDURA FOTO COM BRILHO ELEGANTE ============ */
+        .photo-frame-glow {
+            box-shadow:
+                0 30px 60px -20px rgba(229, 0, 109, 0.35),
+                0 15px 30px -15px rgba(251, 191, 36, 0.4),
+                0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+        }
+        .photo-frame-glow:hover { box-shadow:
+            0 35px 70px -20px rgba(229, 0, 109, 0.45),
+            0 20px 40px -15px rgba(251, 191, 36, 0.5),
+            0 0 0 1px rgba(255, 255, 255, 0.9) inset;
+        }
+
+        /* ============ CORAÇÕES/PÉTALAS FLUTUANTES (PREMIUM) ============ */
+        @keyframes floatHeartUp {
+            0% {
+                transform: translateY(105vh) translateX(0) scale(0.3) rotate(0deg);
+                opacity: 0;
+            }
+            8% {
+                opacity: var(--heart-opacity, 0.7);
+            }
+            50% {
+                transform: translateY(50vh) translateX(var(--sway, 20px)) scale(1.05) rotate(var(--rotate, 12deg));
+                opacity: var(--heart-opacity, 0.6);
+            }
+            85% {
+                opacity: calc(var(--heart-opacity, 0.6) * 0.4);
+            }
+            100% {
+                transform: translateY(-15vh) translateX(calc(var(--sway, 20px) * -1)) scale(0.6) rotate(calc(var(--rotate, 12deg) * -1.5));
+                opacity: 0;
+            }
+        }
+        @keyframes heartGlowPulse {
+            0%, 100% { filter: drop-shadow(0 4px 8px rgba(236, 72, 153, 0.25)); }
+            50% { filter: drop-shadow(0 8px 20px rgba(236, 72, 153, 0.6)); }
+        }
+        .floating-heart {
+            position: fixed;
+            bottom: -40px;
+            pointer-events: none;
+            user-select: none;
+            z-index: 5;
+            animation-name: floatHeartUp;
+            animation-duration: var(--float-duration, 15s);
+            animation-timing-function: cubic-bezier(0.3, 0.1, 0.4, 1);
+            animation-iteration-count: infinite;
+            filter: drop-shadow(0 4px 8px rgba(236, 72, 153, 0.25));
+            will-change: transform, opacity;
+        }
+        .floating-heart.heart-pulse {
+            animation-name: floatHeartUp, heartGlowPulse;
+            animation-duration: var(--float-duration, 15s), var(--pulse-duration, 2.5s);
+            animation-timing-function: cubic-bezier(0.3, 0.1, 0.4, 1), ease-in-out;
+            animation-iteration-count: infinite, infinite;
+        }
+
+        /* ============ MODAL ANIM ============ */
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.92) translateY(8px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-animate { animation: fadeInScale 0.28s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+        /* ============ REVEAL ON SCROLL ============ */
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease-out, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+        .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+        /* ============ CARDS CUPOM ESTILO TICKET ============ */
+        .coupon-card {
+            position: relative;
+            background: #fff;
+            border-radius: 1.25rem;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+            box-shadow: 0 4px 14px -4px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        .coupon-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 22px 40px -12px rgba(229, 0, 109, 0.22), 0 8px 16px -8px rgba(15, 23, 42, 0.08);
+        }
+        .coupon-card::before,
+        .coupon-card::after {
+            content: "";
+            position: absolute;
+            width: 20px; height: 20px;
+            background: #fdf8fa;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+            pointer-events: none;
+        }
+        .coupon-card::before { left: -10px; }
+        .coupon-card::after { right: -10px; }
+        .coupon-card.is-hidden { opacity: 0.6; filter: grayscale(0.3); }
+
+        /* ============ BOTÕES ============ */
+        .btn-primary {
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 50%, #f59e0b 100%);
+            background-size: 200% 200%;
+            transition: all 0.35s ease;
+            box-shadow: 0 10px 24px -8px rgba(236, 72, 153, 0.55);
+        }
+        .btn-primary:hover {
+            background-position: 100% 0;
+            box-shadow: 0 16px 32px -8px rgba(236, 72, 153, 0.7);
+            transform: translateY(-1px);
+        }
+
+        /* ============ SCROLLBAR ============ */
+        ::-webkit-scrollbar { width: 10px; height: 10px; }
+        ::-webkit-scrollbar-track { background: #fdf5fa; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #f472b6, #ec4899); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, #ec4899, #db2777); }
+
+        /* ============ SELO FLUTUANTE ============ */
+        @keyframes badgeFloat {
+            0%, 100% { transform: translateY(0) rotate(-2deg); }
+            50% { transform: translateY(-6px) rotate(2deg); }
+        }
+        .badge-float { animation: badgeFloat 4s ease-in-out infinite; }
+
+        /* ============ REDUZIR MOTION ============ */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#fdf8fa] text-slate-800 font-sans antialiased selection:bg-pink-200 selection:text-pink-900 relative overflow-x-hidden">
+
+    <div id="floating-hearts-container" class="fixed inset-0 pointer-events-none overflow-hidden z-[5]" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         BARRA SUPERIOR VIP (AUTO-HIDE NO SCROLL)
+    ========================================================== -->
+    <div id="top-bar" class="sticky top-0 z-40 bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white text-center py-2.5 px-4 text-xs sm:text-sm font-semibold shadow-lg shadow-pink-900/20">
+        <div class="max-w-5xl mx-auto flex items-center justify-center gap-2 flex-wrap">
+            <span class="inline-flex items-center gap-1.5">
+                <span class="relative flex w-2.5 h-2.5">
+                    <span class="absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-75 animate-ping"></span>
+                    <span class="relative inline-flex rounded-full w-2.5 h-2.5 bg-emerald-300"></span>
+                </span>
+                <span>Grupo VIP Esquadrão das Cheirosas</span>
+            </span>
+            <span class="hidden sm:inline opacity-60">•</span>
+            <span class="bg-white/20 backdrop-blur-sm px-2.5 py-0.5 rounded-full text-xs">
+                👑 Promoções diárias e cupons ativos hoje
+            </span>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero-glam-bg border-b border-pink-100/60 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 pt-8 pb-14 sm:pt-14 sm:pb-20">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+
+                <div class="md:col-span-5 flex flex-col items-center reveal">
+                    <div class="relative w-full max-w-[300px] sm:max-w-[340px] group">
+                        <div class="badge-float absolute -top-3 left-1/2 -translate-x-1/2 z-20 whitespace-nowrap bg-gradient-to-r from-amber-400 via-pink-500 to-rose-500 text-white text-[11px] font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-lg border-2 border-white">
+                            💐 Seja bem-vinda 💐
+                        </div>
+
+                        <div class="rounded-[1.75rem] overflow-hidden bg-gradient-to-br from-pink-500 via-rose-400 to-amber-400 p-[3px] photo-frame-glow transition-all duration-500">
+                            <div class="relative rounded-[1.5rem] overflow-hidden bg-pink-950/10 aspect-[9/14] sm:aspect-[3/4]">
+                                <img
+                                    id="welcome-photo"
+                                    src="https://placehold.co/600x800/ec4899/ffffff?text=Esquadr%C3%A3o+das+Cheirosas%0A%0AAdicione+o+link+da+foto%0Ano+Painel+ADM"
+                                    alt="Esquadrão das Cheirosas — Avon, Natura, O Boticário e Eudora"
+                                    class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/600x800/ec4899/ffffff?text=Esquadr%C3%A3o+das+Cheirosas';"
+                                >
+                                <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/50 via-black/15 to-transparent pointer-events-none"></div>
+                                <div class="absolute bottom-3 left-3 right-3 text-center pointer-events-none">
+                                    <span class="inline-block bg-white/95 backdrop-blur-md text-pink-700 text-[11px] font-extrabold px-3 py-1 rounded-full shadow-sm">
+                                        💕 Cupons Exclusivos
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-7 text-center md:text-left reveal">
+                    <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-pink-200/80 text-pink-700 px-3.5 py-1.5 rounded-full text-xs font-bold shadow-sm mb-4">
+                        <i class="fa-solid fa-crown text-amber-500"></i>
+                        <span>ATUALIZADO HOJE • <span id="current-month-year">DEZEMBRO 2026</span></span>
+                    </div>
+
+                    <h1 class="font-display text-fluid-h1 font-black text-slate-900 leading-[1.05] tracking-tight">
+                        Esquadrão das<br>
+                        <span class="gradient-text">Cheirosas</span> <span class="inline-block">💖</span>
+                    </h1>
+
+                    <p class="mt-4 text-fluid-body text-slate-700 leading-relaxed max-w-xl mx-auto md:mx-0">
+                        <strong>Promoções diárias e cupons de descontos EXCLUSIVOS!</strong> Economize até <span class="font-extrabold text-pink-600">60% OFF</span> + brindes e frete grátis nas suas marcas favoritas de perfumaria e beleza.
+                    </p>
+
+                    <div class="mt-5 flex flex-wrap items-center justify-center md:justify-start gap-2">
+                        <span class="bg-avon text-white text-xs sm:text-sm font-extrabold tracking-wide px-4 py-1.5 rounded-full shadow-md shadow-pink-500/30 hover:scale-105 transition-transform">AVON</span>
+                        <span class="bg-natura text-white text-xs sm:text-sm font-extrabold tracking-wide px-4 py-1.5 rounded-full shadow-md shadow-orange-500/30 hover:scale-105 transition-transform">natura</span>
+                        <span class="bg-boticario text-white text-xs sm:text-sm font-extrabold tracking-wide px-4 py-1.5 rounded-full shadow-md shadow-emerald-500/30 hover:scale-105 transition-transform">O Boticário</span>
+                        <span class="bg-eudora text-white text-xs sm:text-sm font-extrabold tracking-wide px-4 py-1.5 rounded-full shadow-md shadow-purple-500/30 hover:scale-105 transition-transform">eudora</span>
+                    </div>
+
+                    <div class="mt-7 flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3">
+                        <a href="#grupo-vip" data-whatsapp-link="vip" class="btn-whatsapp-pulse w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white font-extrabold text-base px-7 py-4 rounded-2xl shadow-lg transition">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>ENTRAR NO GRUPO VIP GRÁTIS</span>
+                        </a>
+                        <a href="#cupons" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-pink-50 text-pink-700 border-2 border-pink-200 hover:border-pink-300 font-bold text-base px-6 py-3.5 rounded-2xl shadow-sm transition">
+                            <i class="fa-solid fa-ticket"></i>
+                            <span>Ver Cupons de Hoje</span>
+                        </a>
+                    </div>
+
+                    <p class="mt-3.5 text-xs text-slate-500 flex items-center justify-center md:justify-start gap-1.5">
+                        <i class="fa-solid fa-lock text-emerald-600"></i>
+                        <span>Grupo silencioso e 100% gratuito • Seu número não fica visível.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-12 sm:py-16 space-y-16">
+
+        <section id="cupons" aria-labelledby="titulo-cupons" class="reveal">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-pink-600 bg-pink-100 px-3 py-1 rounded-full">
+                    🔥 Cupons Verificados Hoje
+                </span>
+                <h2 id="titulo-cupons" class="font-display text-fluid-h2 font-extrabold text-slate-900 mt-3">
+                    Pegue seu Cupom de Desconto
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Filtre pela sua marca favorita, clique em <strong>Pegar Cupom</strong> e ative o desconto na loja oficial.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-8" role="tablist" aria-label="Filtrar cupons por marca">
+                <button data-filter="all" class="filter-btn active px-4 py-2.5 rounded-full text-sm font-bold transition-all shadow-sm bg-slate-900 text-white">
+                    🌸 Todas
+                </button>
+                <button data-filter="avon" class="filter-btn px-4 py-2.5 rounded-full text-sm font-bold transition-all shadow-sm bg-white text-avon border border-pink-200 hover:bg-pink-50">
+                    AVON
+                </button>
+                <button data-filter="natura" class="filter-btn px-4 py-2.5 rounded-full text-sm font-bold transition-all shadow-sm bg-white text-natura border border-orange-200 hover:bg-orange-50">
+                    Natura
+                </button>
+                <button data-filter="boticario" class="filter-btn px-4 py-2.5 rounded-full text-sm font-bold transition-all shadow-sm bg-white text-boticario border border-emerald-200 hover:bg-emerald-50">
+                    O Boticário
+                </button>
+                <button data-filter="eudora" class="filter-btn px-4 py-2.5 rounded-full text-sm font-bold transition-all shadow-sm bg-white text-eudora border border-purple-200 hover:bg-purple-50">
+                    Eudora
+                </button>
+            </div>
+
+            <div id="coupons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+        </section>
+
+        <section id="grupo-vip" class="reveal relative rounded-3xl overflow-hidden bg-gradient-to-br from-emerald-600 via-green-600 to-teal-700 text-white p-7 sm:p-10 shadow-2xl shadow-emerald-900/20">
+            <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(circle at 20% 20%, white 0, transparent 40%), radial-gradient(circle at 80% 80%, white 0, transparent 40%);"></div>
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                <div class="max-w-xl">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold mb-3">
+                        <i class="fa-solid fa-bolt text-amber-300"></i>
+                        <span>VAGAS ABERTAS HOJE • 100% GRATUITO</span>
+                    </div>
+                    <h2 class="font-display text-fluid-h2 font-black leading-tight">
+                        RECEBA NOVOS CUPONS NO WHATSAPP
+                    </h2>
+                    <p class="mt-2.5 text-emerald-50 text-sm sm:text-base leading-relaxed">
+                        Cupons exclusivos, promoções relâmpago, brindes e bugs da <strong>Avon, Natura, O Boticário e Eudora</strong> enviados em tempo real no seu celular!
+                    </p>
+                    <div class="mt-4 flex items-center justify-center md:justify-start gap-2 text-xs sm:text-sm font-semibold text-emerald-100">
+                        <i class="fa-solid fa-users"></i>
+                        <span>Mais de 10.000 cheirosas economizando todos os dias</span>
+                    </div>
+                </div>
+                <div class="w-full md:w-auto flex-shrink-0">
+                    <a href="#" data-whatsapp-link="vip" class="w-full md:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-emerald-50 text-emerald-700 font-black text-base px-8 py-4 rounded-2xl shadow-xl transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-2xl text-emerald-600"></i>
+                        <span>ENTRAR NO GRUPO</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-amber-600 bg-amber-100 px-3 py-1 rounded-full">
+                    Passo a Passo Simples
+                </span>
+                <h2 class="font-display text-fluid-h2 font-extrabold text-slate-900 mt-3">
+                    Como utilizar meu cupom de desconto?
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Saiba como aplicar corretamente seu cupom nos sites e apps oficiais.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100 hover:border-pink-200 hover:bg-pink-50/30 transition">
+                    <div class="w-10 h-10 rounded-xl bg-pink-600 text-white font-black flex items-center justify-center text-lg mb-3 shadow-sm">1</div>
+                    <h3 class="font-bold text-slate-900 mb-1.5">Ative o Cupom</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Clique em um dos botões <strong>👀 PEGAR CUPOM</strong> acima para revelar o código e abrir a loja oficial.
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100 hover:border-amber-200 hover:bg-amber-50/30 transition">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500 text-white font-black flex items-center justify-center text-lg mb-3 shadow-sm">2</div>
+                    <h3 class="font-bold text-slate-900 mb-1.5">Escolha seus Queridinhos</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Adicione perfumes, hidratantes, maquiagens e kits da sua marca favorita na sacola.
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100 hover:border-emerald-200 hover:bg-emerald-50/30 transition">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-black flex items-center justify-center text-lg mb-3 shadow-sm">3</div>
+                    <h3 class="font-bold text-slate-900 mb-1.5">Aplique o Código</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Na etapa do carrinho, clique em <em>“Possui cupom de desconto?”</em>, cole o código e clique em <strong>APLICAR</strong>.
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100 hover:border-purple-200 hover:bg-purple-50/30 transition">
+                    <div class="w-10 h-10 rounded-xl bg-purple-600 text-white font-black flex items-center justify-center text-lg mb-3 shadow-sm">4</div>
+                    <h3 class="font-bold text-slate-900 mb-1.5">Finalize com Desconto</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Confira o desconto aplicado no valor total e clique em <strong>FINALIZAR COMPRA</strong> com entrega oficial garantida!
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-6 bg-amber-50 border border-amber-200 rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                <i class="fa-solid fa-circle-exclamation text-amber-500 text-xl mt-0.5 flex-shrink-0"></i>
+                <p class="text-xs sm:text-sm text-amber-900 leading-relaxed">
+                    <strong>Atenção:</strong> para garantir que o desconto seja validado corretamente, clique primeiro em um dos botões de ativação acima para acessar a loja oficial e aplique o código exclusivo exibido no pop-up.
+                </p>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <h2 class="font-display text-fluid-h2 font-extrabold text-slate-900">
+                    Por que participar do Esquadrão das Cheirosas?
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Monitoramos promoções todos os dias para você pagar muito menos nos originais.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:shadow-pink-500/10 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-pink-100 text-pink-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Autenticidade Garantida</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Todas as ofertas direcionam para os sites oficiais da <strong>Avon, Natura, O Boticário e Eudora</strong>, com entrega rápida e produtos 100% originais.
+                    </p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:shadow-amber-500/10 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Economia Real Todo Dia</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Combinamos promoções do site, descontos progressivos, brindes e cupons exclusivos para você economizar até <strong>60% OFF</strong>.
+                    </p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:shadow-emerald-500/10 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-bell-slash"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Sem Spam e Privacidade</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Apenas as administradoras enviam ofertas selecionadas. Seu número fica protegido e você pode sair quando quiser.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal rounded-3xl bg-gradient-to-br from-slate-900 via-pink-950 to-slate-900 text-white p-8 sm:p-12 text-center shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle at 15% 30%, #f59e0b 0, transparent 35%), radial-gradient(circle at 85% 70%, #ec4899 0, transparent 40%);"></div>
+            <div class="max-w-2xl mx-auto relative z-10">
+                <span class="inline-block bg-amber-400 text-slate-950 font-black text-xs sm:text-sm uppercase tracking-widest px-4 py-1.5 rounded-full mb-4">
+                    🚨 ATENÇÃO!!!
+                </span>
+                <h2 class="font-display text-fluid-h2 font-black leading-tight">
+                    Economize até <span class="text-amber-400">60%</span> em suas compras!
+                </h2>
+                <p class="mt-3 text-pink-100 text-sm sm:text-base leading-relaxed">
+                    Entre agora no nosso grupo de ofertas e receba promoções relâmpago, cupons diários e achadinhos em primeira mão.
+                </p>
+
+                <p class="mt-5 font-extrabold text-amber-300 text-sm sm:text-base tracking-wide">
+                    CLIQUE NO BOTÃO ABAIXO ⬇️
+                </p>
+
+                <div class="mt-4 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <a href="#" data-whatsapp-link="offers" class="btn-whatsapp-pulse w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 text-white font-black text-base px-8 py-4 rounded-2xl transition">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>GRUPO DE NOVOS CUPONS</span>
+                    </a>
+                    <a href="#" data-whatsapp-link="offers" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 btn-primary text-white font-extrabold text-base px-7 py-4 rounded-2xl">
+                        <i class="fa-solid fa-gift"></i>
+                        <span>ACHADINHOS DE BELEZA</span>
+                    </a>
+                </div>
+
+                <p class="mt-6 text-xs text-pink-200/80 max-w-lg mx-auto leading-relaxed">
+                    <strong>Aviso:</strong> seu número não ficará visível para os participantes do grupo. Apenas administradoras do <strong>Esquadrão das Cheirosas</strong> enviam mensagens.
+                </p>
+            </div>
+        </section>
+
+        <section class="reveal text-center py-4">
+            <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">
+                Compartilhe com as amigas 💕
+            </h3>
+            <p class="text-sm text-slate-500 mt-1 mb-5">
+                Ajude quem você ama a pagar mais barato nos perfumes e cosméticos favoritos.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <button id="share-whatsapp" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm px-5 py-3 rounded-2xl shadow-md shadow-emerald-500/30 transition hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Enviar no WhatsApp</span>
+                </button>
+                <button id="share-copy-link" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-bold text-sm px-5 py-3 rounded-2xl shadow-sm transition hover:-translate-y-0.5">
+                    <i class="fa-solid fa-link"></i>
+                    <span>Copiar Link da Página</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-8 px-4 text-center text-xs sm:text-sm text-slate-500">
+        <div class="max-w-5xl mx-auto space-y-2">
+            <p class="font-bold text-slate-700">👑 Esquadrão das Cheirosas — Cupons e Promoções Diárias</p>
+            <p class="max-w-2xl mx-auto text-xs leading-relaxed">
+                Divulgamos ofertas e cupons promocionais das lojas oficiais Avon, Natura, O Boticário e Eudora. Preços, descontos e validade dos cupons podem sofrer alterações sem aviso prévio conforme campanhas de cada marca.
+            </p>
+            <p class="pt-2 text-xs text-slate-400">
+                © <span id="footer-year">2026</span> Esquadrão das Cheirosas. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- MODAL CUPOM -->
+    <div id="coupon-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden modal-animate">
+            <div id="modal-header" class="bg-gradient-to-r from-pink-600 to-rose-500 p-5 text-white flex items-center justify-between">
+                <div>
+                    <span id="modal-brand-badge" class="inline-block bg-white/25 backdrop-blur-sm text-white text-xs font-extrabold uppercase px-2.5 py-0.5 rounded-full mb-1">MARCA</span>
+                    <h3 id="modal-title" class="font-display text-xl font-black leading-tight">20% OFF</h3>
+                </div>
+                <button id="close-modal" class="w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center text-white transition" aria-label="Fechar">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <div class="p-6 text-center space-y-5">
+                <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed">
+                    Copie o código abaixo e cole no carrinho da loja oficial para ativar o desconto.
+                </p>
+
+                <div class="bg-pink-50 border-2 border-dashed border-pink-300 rounded-2xl p-4">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-pink-500 mb-1">Código do Cupom</span>
+                    <div id="modal-code" class="font-display text-2xl sm:text-3xl font-black tracking-widest text-slate-900 select-all">
+                        CHEIROSAS15
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2.5">
+                    <button id="copy-code-btn" class="w-full py-3.5 px-5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm flex items-center justify-center gap-2 shadow-md transition">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copy-code-text">Copiar Código</span>
+                    </button>
+                    <a id="modal-store-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl btn-primary text-white font-extrabold text-sm flex items-center justify-center gap-2">
+                        <span>Ir para a Loja Oficial</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <p class="text-xs text-slate-500">
+                    💡 <strong>Dica:</strong> Clique em <em>"Ir para a Loja Oficial"</em> acima para validar o cupom corretamente.
+                </p>
+
+                <div class="pt-3 border-t border-slate-100">
+                    <a href="#" data-whatsapp-link="vip" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 hover:text-emerald-700">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Quer mais cupons como este? Entre no Grupo VIP</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGIN ADM -->
+    <div id="admin-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="admin-login-title">
+        <div class="bg-white w-full max-w-sm rounded-3xl shadow-2xl overflow-hidden modal-animate border border-pink-100">
+            <div class="bg-gradient-to-r from-pink-600 via-rose-500 to-amber-500 p-6 text-white text-center relative">
+                <button id="close-admin-login" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition" aria-label="Fechar">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-2xl mx-auto mb-3 shadow-inner">
+                    👑
+                </div>
+                <h3 id="admin-login-title" class="font-display text-xl font-black">Área da Administradora</h3>
+                <p class="text-xs text-pink-100 mt-1">Digite a senha para gerenciar cupons e a foto</p>
+            </div>
+
+            <form id="admin-login-form" class="p-6 space-y-4">
+                <div>
+                    <label for="admin-password-input" class="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1.5">
+                        Senha de Acesso
+                    </label>
+                    <div class="relative">
+                        <input id="admin-password-input" type="password" required autocomplete="current-password" placeholder="Digite sua senha..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-11 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-pink-400 focus:bg-white transition">
+                        <button type="button" id="toggle-password-visibility" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-pink-600 p-1" aria-label="Mostrar senha">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <p id="admin-login-error" class="hidden mt-2 text-xs font-bold text-rose-600 flex items-center gap-1">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span>Senha incorreta! Tente novamente.</span>
+                    </p>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 px-5 rounded-2xl btn-primary text-white font-extrabold text-sm">
+                    Entrar no Painel ADM
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- PAINEL ADM -->
+    <div id="admin-panel-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-4 bg-slate-950/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="admin-panel-title">
+        <div class="bg-slate-50 w-full max-w-4xl max-h-[92vh] rounded-3xl shadow-2xl overflow-hidden flex flex-col modal-animate border border-pink-200">
+            <div class="bg-gradient-to-r from-slate-900 via-pink-950 to-slate-900 text-white px-5 py-4 flex items-center justify-between gap-3 flex-shrink-0">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-2xl bg-pink-500/20 border border-pink-400/30 flex items-center justify-center text-xl">👑</span>
+                    <div>
+                        <h3 id="admin-panel-title" class="font-display text-lg font-black leading-tight">Painel ADM</h3>
+                        <p id="admin-storage-status" class="text-[11px] text-pink-200 flex items-center gap-1.5 mt-0.5">
+                            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                            <span>Verificando conexão...</span>
+                        </p>
+                    </div>
+                </div>
+                <button id="close-admin-panel" type="button" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-xmark"></i>
+                    <span class="hidden sm:inline">Sair</span>
+                </button>
+            </div>
+
+            <div class="bg-white border-b border-slate-200 px-5 pt-3 flex items-center gap-2 flex-shrink-0">
+                <button type="button" data-admin-tab="coupons" class="admin-tab-btn px-4 py-2.5 text-xs sm:text-sm font-extrabold rounded-t-xl border-b-2 border-pink-600 text-pink-600 bg-pink-50/50 transition">
+                    <i class="fa-solid fa-ticket mr-1.5"></i>Gerenciar Cupons
+                </button>
+                <button type="button" data-admin-tab="settings" class="admin-tab-btn px-4 py-2.5 text-xs sm:text-sm font-bold rounded-t-xl border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition">
+                    <i class="fa-solid fa-image mr-1.5"></i>Foto & Links
+                </button>
+            </div>
+
+            <div class="p-5 overflow-y-auto flex-1 space-y-6">
+                <div id="admin-tab-coupons" class="space-y-6">
+                    <form id="coupon-form" class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+                        <div class="flex items-center justify-between gap-2">
+                            <h4 id="coupon-form-title" class="font-display text-base font-extrabold text-slate-900">
+                                ➕ Adicionar Novo Cupom
+                            </h4>
+                            <button type="button" id="cancel-edit-coupon" class="hidden text-xs font-bold text-slate-500 hover:text-rose-600">
+                                Cancelar edição
+                            </button>
+                        </div>
+
+                        <input type="hidden" id="edit-coupon-id" value="">
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Marca *</label>
+                                <select id="c-brand" required class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                    <option value="avon">AVON</option>
+                                    <option value="natura">Natura</option>
+                                    <option value="boticario">O Boticário</option>
+                                    <option value="eudora">Eudora</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Título *</label>
+                                <input id="c-highlight" type="text" required placeholder="Ex: 25% OFF" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Código *</label>
+                                <input id="c-code" type="text" required placeholder="Ex: CHEIROSAS25" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm font-bold uppercase focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Etiqueta</label>
+                                <input id="c-tag" type="text" placeholder="Ex: 🔥 Mais usado hoje" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Texto do Botão</label>
+                                <input id="c-button" type="text" value="👀 PEGAR CUPOM" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Link da Loja</label>
+                                <input id="c-url" type="url" placeholder="https://... (vazio = padrão)" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Descrição *</label>
+                            <textarea id="c-desc" rows="2" required placeholder="Ex: Aproveite desconto + brinde em compras acima de R$ 99." class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+                        </div>
+
+                        <div class="flex items-center gap-2 bg-pink-50/60 border border-pink-200 rounded-xl p-3">
+                            <input type="checkbox" id="c-hidden" class="w-4 h-4 rounded accent-pink-600 cursor-pointer">
+                            <label for="c-hidden" class="text-xs font-bold text-slate-700 cursor-pointer select-none">
+                                🙈 Ocultar este cupom no site (fica salvo no ADM mas não aparece para o público)
+                            </label>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-end gap-2">
+                            <button type="submit" id="save-coupon-btn" class="px-6 py-3 rounded-xl btn-primary text-white font-extrabold text-sm">
+                                💾 Salvar Cupom
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <h4 class="font-display text-base font-extrabold text-slate-900">
+                                📋 Cupons Publicados (<span id="admin-coupon-count">0</span>)
+                            </h4>
+                            <span class="text-xs text-slate-500 hidden sm:inline">Use 👁️ para mostrar/ocultar</span>
+                        </div>
+                        <div id="admin-coupons-list" class="space-y-2.5"></div>
+                    </div>
+                </div>
+
+                <div id="admin-tab-settings" class="hidden space-y-5">
+                    <form id="settings-form" class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-5">
+                        <div>
+                            <h4 class="font-display text-base font-extrabold text-slate-900 mb-1">
+                                🖼️ Foto de Boas-Vindas (URL)
+                            </h4>
+                            <p class="text-xs text-slate-500 mb-3">
+                                Cole o link direto da imagem (ImgBB, Imgur, Postimages...). Assim a página fica leve e você troca quando quiser.
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+                                <div class="sm:col-span-8">
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">URL da Foto</label>
+                                    <input id="s-photo-url" type="url" placeholder="https://i.ibb.co/.../foto.jpg" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                </div>
+                                <div class="sm:col-span-4 flex justify-center">
+                                    <div class="w-24 h-32 rounded-2xl overflow-hidden border-2 border-pink-300 bg-pink-50 shadow-sm">
+                                        <img id="admin-photo-preview" src="https://placehold.co/200x260/ec4899/ffffff?text=Pr%C3%A9via" alt="Prévia" class="w-full h-full object-cover object-top">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="border-slate-100">
+
+                        <div class="space-y-3.5">
+                            <h4 class="font-display text-base font-extrabold text-slate-900">
+                                🔗 Links do WhatsApp (Grupos)
+                            </h4>
+
+                            <div class="bg-emerald-50/60 border border-emerald-200 rounded-xl p-3.5 space-y-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">
+                                        <i class="fa-solid fa-crown text-amber-500 mr-1"></i> Grupo VIP (WhatsApp) *
+                                    </label>
+                                    <input id="s-whatsapp-url" type="url" required placeholder="https://chat.whatsapp.com/..." class="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                                    <p class="text-[11px] text-slate-500 mt-1">Usado nos botões principais: hero, banner VIP, modal e estado vazio.</p>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">
+                                        <i class="fa-solid fa-bolt text-pink-500 mr-1"></i> Grupo de Ofertas (WhatsApp)
+                                    </label>
+                                    <input id="s-whatsapp-offers-url" type="url" placeholder="https://chat.whatsapp.com/... (vazio = usa o VIP)" class="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                    <p class="text-[11px] text-slate-500 mt-1">Usado nos cards de cupom, "novos cupons" e "achadinhos". Se vazio, usa o link VIP.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="border-slate-100">
+
+                        <div class="space-y-3.5">
+                            <h4 class="font-display text-base font-extrabold text-slate-900">
+                                🏬 Links das Lojas Oficiais
+                            </h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <div>
+                                    <label class="block text-xs font-bold text-avon mb-1">Link AVON</label>
+                                    <input id="s-store-avon" type="url" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-natura mb-1">Link Natura</label>
+                                    <input id="s-store-natura" type="url" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-boticario mb-1">Link O Boticário</label>
+                                    <input id="s-store-boticario" type="url" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-eudora mb-1">Link Eudora</label>
+                                    <input id="s-store-eudora" type="url" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-purple-400">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-end pt-2">
+                            <button type="submit" class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md transition">
+                                ✅ Salvar Foto e Links
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300 bg-slate-900 text-white text-sm font-bold px-5 py-3 rounded-full shadow-xl flex items-center gap-2">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toast-message">Cupom copiado!</span>
+    </div>
+
+    <button id="scroll-top-btn" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-pink-600 hover:bg-pink-700 text-white shadow-lg items-center justify-center transition" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="cookie-banner" class="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-sm z-40 bg-white border border-slate-200 rounded-2xl p-4 shadow-xl flex flex-col gap-3">
+        <p class="text-xs text-slate-600 leading-relaxed">
+            🍪 Usamos cookies para oferecer a melhor experiência e manter os cupons sempre atualizados.
+        </p>
+        <div class="flex items-center gap-2">
+            <button id="cookie-accept" class="flex-1 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold py-2 px-3 rounded-xl transition">
+                OK, ENTENDI
+            </button>
+            <button id="cookie-close" class="bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold py-2 px-3 rounded-xl transition">
+                FECHAR
+            </button>
+        </div>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import {
+            getFirestore, doc, setDoc, addDoc, updateDoc, deleteDoc, onSnapshot, collection
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+         const firebaseConfig = {
+  apiKey: "AIzaSyCB38WnYMpHHEYAAUNvhFq2f-11GGtgHoU",
+  authDomain: "rota2d.firebaseapp.com",
+  databaseURL: "https://rota2d-default-rtdb.firebaseio.com",
+  projectId: "rota2d",
+  storageBucket: "rota2d.firebasestorage.app",
+  messagingSenderId: "666041472214",
+  appId: "1:666041472214:web:428c49431d8acc5759e577"
+};
+
+        const ADMIN_PASSWORD = "cheirosaadmin123";
+
+        const BRAND_META = {
+            avon: { label: "AVON", badgeBg: "bg-avon", borderAccent: "border-pink-200/80" },
+            natura: { label: "Natura", badgeBg: "bg-natura", borderAccent: "border-orange-200/80" },
+            boticario: { label: "O Boticário", badgeBg: "bg-boticario", borderAccent: "border-emerald-200/80" },
+            eudora: { label: "Eudora", badgeBg: "bg-eudora", borderAccent: "border-purple-200/80" }
+        };
+
+        const DEFAULT_SETTINGS = {
+            welcomePhotoUrl: "https://placehold.co/600x800/ec4899/ffffff?text=Esquadr%C3%A3o+das+Cheirosas%0A%0AAdicione+o+link+da+foto%0Ano+Painel+ADM",
+            whatsappGroupUrl: "https://chat.whatsapp.com/SEU-LINK-DO-GRUPO-AQUI",
+            whatsappOffersUrl: "",
+            stores: {
+                avon: "https://www.avon.com.br/",
+                natura: "https://www.natura.com.br/",
+                boticario: "https://www.boticario.com.br/",
+                eudora: "https://www.eudora.com.br/"
+            }
+        };
+
+        const INITIAL_DEMO_COUPONS = [
+            { id: "demo-1", brand: "natura", highlight: "25% OFF MADRUGADA", tag: "🔥 Mais usado hoje", description: "Aproveite o Cupom Natura válido hoje e garanta descontos especiais + brinde exclusivo em selecionados.", code: "CHEIROSAS25", buttonText: "👀 PEGAR CUPOM", storeUrl: "", hidden: false },
+            { id: "demo-2", brand: "avon", highlight: "20% OFF 1ª COMPRA", tag: "💐 Frete Grátis", description: "Ganhe 20% de desconto em sua primeira compra no site ou app da Avon + frete grátis nas campanhas ativas.", code: "AVONCHEIROSA20", buttonText: "👀 PEGAR CUPOM", storeUrl: "", hidden: false },
+            { id: "demo-3", brand: "boticario", highlight: "DESCONTO PROGRESSIVO", tag: "🌸 Perfumaria", description: "Compre mais e pague menos: 2 itens 20% OFF | 3 itens ou mais 30% OFF nos queridinhos do Boticário.", code: "BOTI30OFF", buttonText: "👀 PEGAR OFERTAS", storeUrl: "", hidden: false },
+            { id: "demo-4", brand: "eudora", highlight: "15% OFF EXCLUSIVO", tag: "👑 Siàge & Perfumes", description: "Ganhe 15% de desconto extra nas suas compras Eudora + brindes selecionados no carrinho.", code: "EUDORAVIP15", buttonText: "👀 PEGAR CUPOM", storeUrl: "", hidden: false }
+        ];
+
+        let siteSettings = JSON.parse(JSON.stringify(DEFAULT_SETTINGS));
+        let coupons = [...INITIAL_DEMO_COUPONS];
+        let activeFilter = "all";
+        let currentCouponCode = "";
+        let toastTimeout = null;
+        let pendingDeleteId = null;
+
+        const appId = typeof __app_id !== "undefined" ? __app_id : "esquadrao-das-cheirosas";
+        let db = null, auth = null, currentUser = null, isCloudReady = false;
+
+        const couponsGrid = document.getElementById("coupons-grid");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const modal = document.getElementById("coupon-modal");
+        const modalHeader = document.getElementById("modal-header");
+        const modalBrandBadge = document.getElementById("modal-brand-badge");
+        const modalTitle = document.getElementById("modal-title");
+        const modalDesc = document.getElementById("modal-desc");
+        const modalCode = document.getElementById("modal-code");
+        const modalStoreLink = document.getElementById("modal-store-link");
+        const copyCodeBtn = document.getElementById("copy-code-btn");
+        const copyCodeText = document.getElementById("copy-code-text");
+        const closeModalBtn = document.getElementById("close-modal");
+        const toast = document.getElementById("toast");
+        const toastMessage = document.getElementById("toast-message");
+        const welcomePhotoImg = document.getElementById("welcome-photo");
+
+        const adminLoginModal = document.getElementById("admin-login-modal");
+        const adminLoginForm = document.getElementById("admin-login-form");
+        const adminPasswordInput = document.getElementById("admin-password-input");
+        const adminLoginError = document.getElementById("admin-login-error");
+        const adminPanelModal = document.getElementById("admin-panel-modal");
+        const adminStorageStatus = document.getElementById("admin-storage-status");
+        const adminCouponsList = document.getElementById("admin-coupons-list");
+        const adminCouponCount = document.getElementById("admin-coupon-count");
+        const couponForm = document.getElementById("coupon-form");
+        const couponFormTitle = document.getElementById("coupon-form-title");
+        const cancelEditBtn = document.getElementById("cancel-edit-coupon");
+        const settingsForm = document.getElementById("settings-form");
+        const sPhotoUrlInput = document.getElementById("s-photo-url");
+        const adminPhotoPreview = document.getElementById("admin-photo-preview");
+
+        /* ============ HELPER: URL do WhatsApp ============ */
+        function getWhatsAppUrl(type = "vip") {
+            if (type === "offers") {
+                return siteSettings.whatsappOffersUrl || siteSettings.whatsappGroupUrl || DEFAULT_SETTINGS.whatsappGroupUrl;
+            }
+            return siteSettings.whatsappGroupUrl || DEFAULT_SETTINGS.whatsappGroupUrl;
+        }
+
+        /* ============ CORAÇÕES FLUTUANTES PREMIUM ============ */
+        function createFloatingHearts() {
+            const container = document.getElementById("floating-hearts-container");
+            if (!container) return;
+            container.innerHTML = "";
+
+            const heartIcons = ["💖", "💕", "💗", "🌸", "🌺", "🌷", "🩷", "💐", "🌹", "🎀", "✨"];
+            const isMobile = window.innerWidth < 640;
+            const totalHearts = isMobile ? 14 : 24;
+
+            for (let i = 0; i < totalHearts; i++) {
+                const heart = document.createElement("span");
+                heart.className = "floating-heart";
+                heart.textContent = heartIcons[Math.floor(Math.random() * heartIcons.length)];
+
+                const size = 12 + Math.random() * 22;
+                const duration = 14 + Math.random() * 16;
+                const delay = Math.random() * -30;
+                const sway = (Math.random() > 0.5 ? 1 : -1) * (20 + Math.random() * 40);
+                const rotate = (Math.random() > 0.5 ? 1 : -1) * (10 + Math.random() * 25);
+                const opacity = 0.35 + Math.random() * 0.5;
+
+                heart.style.left = `${Math.random() * 98}%`;
+                heart.style.fontSize = `${size}px`;
+                heart.style.setProperty("--float-duration", `${duration}s`);
+                heart.style.setProperty("--pulse-duration", `${2 + Math.random() * 1.5}s`);
+                heart.style.setProperty("--sway", `${sway}px`);
+                heart.style.setProperty("--rotate", `${rotate}deg`);
+                heart.style.setProperty("--heart-opacity", opacity);
+                heart.style.animationDelay = `${delay}s`;
+
+                if (Math.random() > 0.75) {
+                    heart.style.filter = `blur(${0.8 + Math.random() * 1.2}px)`;
+                }
+
+                if (Math.random() > 0.6) {
+                    heart.classList.add("heart-pulse");
+                }
+
+                container.appendChild(heart);
+            }
+        }
+
+        /* ============ REVEAL ON SCROLL ============ */
+        function initRevealObserver() {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add("in-view");
+                        io.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+            document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+        }
+
+        function showToast(message) {
+            toastMessage.textContent = message;
+            toast.classList.remove("opacity-0", "translate-y-4");
+            toast.classList.add("opacity-100", "translate-y-0");
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove("opacity-100", "translate-y-0");
+                toast.classList.add("opacity-0", "translate-y-4");
+            }, 2800);
+        }
+
+        function copyToClipboard(text) {
+            try {
+                const tempInput = document.createElement("textarea");
+                tempInput.value = text;
+                tempInput.setAttribute("readonly", "");
+                tempInput.style.position = "fixed";
+                tempInput.style.opacity = "0";
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                tempInput.setSelectionRange(0, 99999);
+                document.execCommand("copy");
+                document.body.removeChild(tempInput);
+                return true;
+            } catch (err) { console.error("Erro ao copiar:", err); return false; }
+        }
+
+        function applySiteSettings() {
+            if (siteSettings.welcomePhotoUrl) welcomePhotoImg.src = siteSettings.welcomePhotoUrl;
+
+            // Aplica links do WhatsApp diferenciados por tipo
+            document.querySelectorAll("[data-whatsapp-link]").forEach(el => {
+                const type = el.getAttribute("data-whatsapp-link") || "vip";
+                el.setAttribute("href", getWhatsAppUrl(type));
+                el.setAttribute("target", "_blank");
+                el.setAttribute("rel", "noopener noreferrer");
+            });
+
+            sPhotoUrlInput.value = siteSettings.welcomePhotoUrl || "";
+            adminPhotoPreview.src = siteSettings.welcomePhotoUrl || DEFAULT_SETTINGS.welcomePhotoUrl;
+            document.getElementById("s-whatsapp-url").value = siteSettings.whatsappGroupUrl || "";
+            document.getElementById("s-whatsapp-offers-url").value = siteSettings.whatsappOffersUrl || "";
+            document.getElementById("s-store-avon").value = siteSettings.stores?.avon || "";
+            document.getElementById("s-store-natura").value = siteSettings.stores?.natura || "";
+            document.getElementById("s-store-boticario").value = siteSettings.stores?.boticario || "";
+            document.getElementById("s-store-eudora").value = siteSettings.stores?.eudora || "";
+        }
+
+        function renderCoupons(filterBrand = activeFilter) {
+            activeFilter = filterBrand;
+            // Filtra ocultos
+            const visibleCoupons = coupons.filter(c => !c.hidden);
+            const filtered = filterBrand === "all"
+                ? visibleCoupons
+                : visibleCoupons.filter(c => c.brand === filterBrand);
+
+            if (filtered.length === 0) {
+                const brandName = filterBrand === "all" ? "suas marcas favoritas" : BRAND_META[filterBrand]?.label || "esta marca";
+                couponsGrid.innerHTML = `
+                    <div class="col-span-1 md:col-span-2 bg-gradient-to-br from-pink-50 via-white to-amber-50 border-2 border-dashed border-pink-200 rounded-3xl p-8 sm:p-10 text-center shadow-sm">
+                        <div class="w-16 h-16 rounded-full bg-pink-100 text-3xl flex items-center justify-center mx-auto mb-4 shadow-inner">💖</div>
+                        <h3 class="font-display text-xl sm:text-2xl font-black text-slate-900">
+                            Novos cupons chegando em breve!
+                        </h3>
+                        <p class="mt-3 text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed">
+                            Oi, maravilhosa! 💕 Estamos garimpando os melhores cupons fresquinhos para <strong>${brandName}</strong>.
+                            Em breve estarão aqui! Enquanto isso, entra no nosso <strong>Grupo VIP do WhatsApp</strong> — lá enviamos em primeira mão! 👑💐
+                        </p>
+                        <div class="mt-6">
+                            <a href="${getWhatsAppUrl("vip")}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-pulse inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white font-extrabold text-sm sm:text-base px-7 py-4 rounded-2xl shadow-lg transition">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                <span>ENTRAR NO GRUPO VIP</span>
+                            </a>
+                        </div>
+                    </div>`;
+                return;
+            }
+
+            couponsGrid.innerHTML = filtered.map(coupon => {
+                const meta = BRAND_META[coupon.brand] || BRAND_META.avon;
+                return `
+                    <article class="coupon-card border ${meta.borderAccent} p-6 flex flex-col justify-between gap-5">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="${meta.badgeBg} text-white text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                                    ${meta.label}
+                                </span>
+                                <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">
+                                    ${coupon.tag || "Cupom Ativo"}
+                                </span>
+                            </div>
+                            <h3 class="font-display text-xl sm:text-2xl font-black text-slate-900">
+                                ${coupon.highlight}
+                            </h3>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">${coupon.description}</p>
+                        </div>
+                        <div class="space-y-2.5 pt-2 border-t border-dashed border-slate-200">
+                            <button type="button" data-open-coupon="${coupon.id}" class="w-full py-3.5 px-5 rounded-2xl ${meta.badgeBg} hover:opacity-90 text-white font-extrabold text-sm sm:text-base shadow-md transition transform active:scale-[0.98]">
+                                ${coupon.buttonText || "👀 PEGAR CUPOM"}
+                            </button>
+                            <a href="${getWhatsAppUrl("offers")}" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>➕ Entrar no grupo de ofertas</span>
+                            </a>
+                        </div>
+                    </article>`;
+            }).join("");
+        }
+
+        function renderAdminCouponsList() {
+            adminCouponCount.textContent = coupons.length;
+            if (coupons.length === 0) {
+                adminCouponsList.innerHTML = `
+                    <div class="text-center py-6 bg-slate-50 rounded-2xl border border-dashed border-slate-200 text-sm text-slate-500">
+                        Nenhum cupom cadastrado. O site exibe mensagem "em breve"! 💖
+                    </div>`;
+                return;
+            }
+            adminCouponsList.innerHTML = coupons.map(c => {
+                const meta = BRAND_META[c.brand] || BRAND_META.avon;
+                const isConfirming = pendingDeleteId === c.id;
+                const isHidden = !!c.hidden;
+                return `
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-2xl bg-slate-50 border ${isHidden ? 'border-amber-200' : 'border-slate-200/80'}">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span class="${meta.badgeBg} text-white text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full">${meta.label}</span>
+                                <span class="font-extrabold text-sm ${isHidden ? 'text-slate-500 line-through' : 'text-slate-900'}">${c.highlight}</span>
+                                <span class="text-xs font-mono font-bold text-pink-700 bg-pink-100 px-2 py-0.5 rounded-lg">${c.code}</span>
+                                ${isHidden ? `<span class="text-[10px] font-extrabold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">🙈 OCULTO</span>` : ""}
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1 truncate">${c.description}</p>
+                        </div>
+                        <div class="flex items-center gap-2 flex-shrink-0">
+                            <button type="button" data-admin-toggle="${c.id}" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 text-slate-600 border border-slate-200 text-xs font-bold transition" title="${isHidden ? 'Mostrar no site' : 'Ocultar no site'}">
+                                <i class="fa-solid ${isHidden ? 'fa-eye-slash' : 'fa-eye'}"></i>
+                            </button>
+                            <button type="button" data-admin-edit="${c.id}" class="px-3 py-1.5 rounded-xl bg-white hover:bg-amber-50 text-amber-700 border border-amber-200 text-xs font-bold transition">
+                                <i class="fa-solid fa-pen mr-1"></i>Editar
+                            </button>
+                            ${isConfirming ? `
+                                <button type="button" data-admin-confirm-delete="${c.id}" class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold transition">Confirmar?</button>
+                                <button type="button" data-admin-cancel-delete class="px-2.5 py-1.5 rounded-xl bg-slate-200 text-slate-700 text-xs font-bold">Não</button>
+                            ` : `
+                                <button type="button" data-admin-delete="${c.id}" class="px-3 py-1.5 rounded-xl bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 text-xs font-bold transition">
+                                    <i class="fa-solid fa-trash mr-1"></i>Excluir
+                                </button>
+                            `}
+                        </div>
+                    </div>`;
+            }).join("");
+        }
+
+        function openCouponModal(couponId) {
+            const coupon = coupons.find(c => String(c.id) === String(couponId));
+            if (!coupon) return;
+            const meta = BRAND_META[coupon.brand] || BRAND_META.avon;
+            const targetUrl = coupon.storeUrl || siteSettings.stores?.[coupon.brand] || DEFAULT_SETTINGS.stores[coupon.brand];
+
+            currentCouponCode = coupon.code;
+            modalBrandBadge.textContent = meta.label;
+            modalTitle.textContent = coupon.highlight;
+            modalDesc.textContent = coupon.description;
+            modalCode.textContent = coupon.code;
+            modalStoreLink.href = targetUrl;
+            modalHeader.className = `${meta.badgeBg} p-5 text-white flex items-center justify-between`;
+            copyCodeText.textContent = "Copiar Código";
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeCouponModal() {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        couponsGrid.addEventListener("click", (e) => {
+            const btn = e.target.closest("[data-open-coupon]");
+            if (btn) openCouponModal(btn.getAttribute("data-open-coupon"));
+        });
+
+        closeModalBtn.addEventListener("click", closeCouponModal);
+        modal.addEventListener("click", (e) => { if (e.target === modal) closeCouponModal(); });
+        copyCodeBtn.addEventListener("click", () => {
+            if (copyToClipboard(currentCouponCode)) {
+                copyCodeText.textContent = "Cupom Copiado! ✓";
+                showToast(`Cupom ${currentCouponCode} copiado!`);
+            }
+        });
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const selectedBrand = btn.getAttribute("data-filter");
+                filterButtons.forEach(b => {
+                    b.classList.remove("bg-slate-900", "text-white", "ring-2", "ring-offset-1", "ring-pink-400");
+                });
+                btn.classList.add("ring-2", "ring-offset-1", "ring-pink-400");
+                if (selectedBrand === "all") btn.classList.add("bg-slate-900", "text-white");
+                renderCoupons(selectedBrand);
+            });
+        });
+
+        /* ============ ADMIN ============ */
+        function checkAdminRoute() {
+            const fullUrlPart = (window.location.hash + window.location.search + window.location.pathname).toLowerCase();
+            if (fullUrlPart.includes("administrador")) openAdminLogin();
+        }
+
+        function openAdminLogin() {
+            if (!adminPanelModal.classList.contains("hidden")) return;
+            adminPasswordInput.value = "";
+            adminLoginError.classList.add("hidden");
+            adminLoginModal.classList.remove("hidden");
+            adminLoginModal.classList.add("flex");
+            setTimeout(() => adminPasswordInput.focus(), 100);
+        }
+
+        function closeAdminLogin() {
+            adminLoginModal.classList.add("hidden");
+            adminLoginModal.classList.remove("flex");
+            if (window.location.hash.toLowerCase().includes("administrador")) {
+                history.replaceState(null, "", window.location.pathname + window.location.search);
+            }
+        }
+
+        function openAdminPanel() {
+            adminLoginModal.classList.add("hidden");
+            adminLoginModal.classList.remove("flex");
+            adminPanelModal.classList.remove("hidden");
+            adminPanelModal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+            applySiteSettings();
+            renderAdminCouponsList();
+        }
+
+        function closeAdminPanel() {
+            adminPanelModal.classList.add("hidden");
+            adminPanelModal.classList.remove("flex");
+            document.body.style.overflow = "";
+            if (window.location.hash.toLowerCase().includes("administrador")) {
+                history.replaceState(null, "", window.location.pathname + window.location.search);
+            }
+        }
+
+        document.getElementById("close-admin-login").addEventListener("click", closeAdminLogin);
+        document.getElementById("close-admin-panel").addEventListener("click", closeAdminPanel);
+
+        document.getElementById("toggle-password-visibility").addEventListener("click", (e) => {
+            const icon = e.currentTarget.querySelector("i");
+            if (adminPasswordInput.type === "password") {
+                adminPasswordInput.type = "text";
+                icon.className = "fa-regular fa-eye-slash";
+            } else {
+                adminPasswordInput.type = "password";
+                icon.className = "fa-regular fa-eye";
+            }
+        });
+
+        adminLoginForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            if (adminPasswordInput.value.trim() === ADMIN_PASSWORD) {
+                adminLoginError.classList.add("hidden");
+                openAdminPanel();
+                showToast("Bem-vinda ao Painel ADM! 👑");
+            } else {
+                adminLoginError.classList.remove("hidden");
+                adminPasswordInput.select();
+            }
+        });
+
+        document.querySelectorAll(".admin-tab-btn").forEach(tabBtn => {
+            tabBtn.addEventListener("click", () => {
+                const target = tabBtn.getAttribute("data-admin-tab");
+                document.querySelectorAll(".admin-tab-btn").forEach(b => {
+                    b.classList.remove("border-pink-600", "text-pink-600", "bg-pink-50/50", "font-extrabold");
+                    b.classList.add("border-transparent", "text-slate-500", "font-bold");
+                });
+                tabBtn.classList.add("border-pink-600", "text-pink-600", "bg-pink-50/50", "font-extrabold");
+                tabBtn.classList.remove("border-transparent", "text-slate-500", "font-bold");
+                document.getElementById("admin-tab-coupons").classList.toggle("hidden", target !== "coupons");
+                document.getElementById("admin-tab-settings").classList.toggle("hidden", target !== "settings");
+            });
+        });
+
+        sPhotoUrlInput.addEventListener("input", () => {
+            const val = sPhotoUrlInput.value.trim();
+            if (val.startsWith("http")) adminPhotoPreview.src = val;
+        });
+
+        function resetCouponForm() {
+            couponForm.reset();
+            document.getElementById("edit-coupon-id").value = "";
+            document.getElementById("c-button").value = "👀 PEGAR CUPOM";
+            document.getElementById("c-hidden").checked = false;
+            couponFormTitle.textContent = "➕ Adicionar Novo Cupom";
+            cancelEditBtn.classList.add("hidden");
+        }
+        cancelEditBtn.addEventListener("click", resetCouponForm);
+
+        couponForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const editId = document.getElementById("edit-coupon-id").value;
+            const payload = {
+                brand: document.getElementById("c-brand").value,
+                highlight: document.getElementById("c-highlight").value.trim(),
+                code: document.getElementById("c-code").value.trim().toUpperCase(),
+                tag: document.getElementById("c-tag").value.trim() || "Cupom Ativo",
+                buttonText: document.getElementById("c-button").value.trim() || "👀 PEGAR CUPOM",
+                storeUrl: document.getElementById("c-url").value.trim(),
+                description: document.getElementById("c-desc").value.trim(),
+                hidden: document.getElementById("c-hidden").checked,
+                updatedAt: Date.now()
+            };
+
+            try {
+                if (isCloudReady && currentUser && db) {
+                    const colRef = collection(db, "artifacts", appId, "public", "data", "coupons");
+                    if (editId) {
+                        await updateDoc(doc(db, "artifacts", appId, "public", "data", "coupons", editId), payload);
+                        showToast("Cupom atualizado online! 💐");
+                    } else {
+                        await addDoc(colRef, payload);
+                        showToast("Novo cupom publicado online! 🎉");
+                    }
+                } else {
+                    if (editId) {
+                        coupons = coupons.map(c => String(c.id) === String(editId) ? { ...c, ...payload } : c);
+                        showToast("Cupom atualizado (prévia)!");
+                    } else {
+                        coupons.unshift({ id: "local-" + Date.now(), ...payload });
+                        showToast("Cupom adicionado (prévia)! 🎉");
+                    }
+                    renderCoupons(activeFilter);
+                    renderAdminCouponsList();
+                }
+                resetCouponForm();
+            } catch (err) {
+                console.error("Erro ao salvar:", err);
+                showToast("Erro ao salvar. Verifique a conexão.");
+            }
+        });
+
+        adminCouponsList.addEventListener("click", async (e) => {
+            // Toggle hidden rápido
+            const toggleBtn = e.target.closest("[data-admin-toggle]");
+            if (toggleBtn) {
+                const id = toggleBtn.getAttribute("data-admin-toggle");
+                const c = coupons.find(item => String(item.id) === String(id));
+                if (!c) return;
+                const newHidden = !c.hidden;
+                try {
+                    if (isCloudReady && currentUser && db) {
+                        await updateDoc(doc(db, "artifacts", appId, "public", "data", "coupons", id), { hidden: newHidden, updatedAt: Date.now() });
+                        showToast(newHidden ? "Cupom ocultado! 🙈" : "Cupom visível! 👁️");
+                    } else {
+                        c.hidden = newHidden;
+                        renderCoupons(activeFilter);
+                        renderAdminCouponsList();
+                        showToast(newHidden ? "Cupom ocultado (prévia)!" : "Cupom visível (prévia)!");
+                    }
+                } catch (err) {
+                    console.error("Erro ao alternar:", err);
+                    showToast("Erro ao alternar visibilidade.");
+                }
+                return;
+            }
+
+            const editBtn = e.target.closest("[data-admin-edit]");
+            if (editBtn) {
+                const id = editBtn.getAttribute("data-admin-edit");
+                const c = coupons.find(item => String(item.id) === String(id));
+                if (!c) return;
+                document.getElementById("edit-coupon-id").value = c.id;
+                document.getElementById("c-brand").value = c.brand;
+                document.getElementById("c-highlight").value = c.highlight;
+                document.getElementById("c-code").value = c.code;
+                document.getElementById("c-tag").value = c.tag || "";
+                document.getElementById("c-button").value = c.buttonText || "👀 PEGAR CUPOM";
+                document.getElementById("c-url").value = c.storeUrl || "";
+                document.getElementById("c-desc").value = c.description;
+                document.getElementById("c-hidden").checked = !!c.hidden;
+                couponFormTitle.textContent = "✏️ Editando Cupom";
+                cancelEditBtn.classList.remove("hidden");
+                couponForm.scrollIntoView({ behavior: "smooth", block: "start" });
+                return;
+            }
+            const delBtn = e.target.closest("[data-admin-delete]");
+            if (delBtn) { pendingDeleteId = delBtn.getAttribute("data-admin-delete"); renderAdminCouponsList(); return; }
+            if (e.target.closest("[data-admin-cancel-delete]")) { pendingDeleteId = null; renderAdminCouponsList(); return; }
+            const confirmDelBtn = e.target.closest("[data-admin-confirm-delete]");
+            if (confirmDelBtn) {
+                const id = confirmDelBtn.getAttribute("data-admin-confirm-delete");
+                pendingDeleteId = null;
+                try {
+                    if (isCloudReady && currentUser && db) {
+                        await deleteDoc(doc(db, "artifacts", appId, "public", "data", "coupons", id));
+                        showToast("Cupom removido online!");
+                    } else {
+                        coupons = coupons.filter(c => String(c.id) !== String(id));
+                        renderCoupons(activeFilter);
+                        renderAdminCouponsList();
+                        showToast("Cupom removido (prévia)!");
+                    }
+                } catch (err) {
+                    console.error("Erro ao excluir:", err);
+                    showToast("Não foi possível excluir.");
+                }
+            }
+        });
+
+        settingsForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const newSettings = {
+                welcomePhotoUrl: sPhotoUrlInput.value.trim() || DEFAULT_SETTINGS.welcomePhotoUrl,
+                whatsappGroupUrl: document.getElementById("s-whatsapp-url").value.trim() || DEFAULT_SETTINGS.whatsappGroupUrl,
+                whatsappOffersUrl: document.getElementById("s-whatsapp-offers-url").value.trim(),
+                stores: {
+                    avon: document.getElementById("s-store-avon").value.trim() || DEFAULT_SETTINGS.stores.avon,
+                    natura: document.getElementById("s-store-natura").value.trim() || DEFAULT_SETTINGS.stores.natura,
+                    boticario: document.getElementById("s-store-boticario").value.trim() || DEFAULT_SETTINGS.stores.boticario,
+                    eudora: document.getElementById("s-store-eudora").value.trim() || DEFAULT_SETTINGS.stores.eudora
+                },
+                updatedAt: Date.now()
+            };
+            try {
+                if (isCloudReady && currentUser && db) {
+                    await setDoc(doc(db, "artifacts", appId, "public", "data", "settings", "siteConfig"), newSettings, { merge: true });
+                    showToast("Foto e links salvos online! 💖");
+                } else {
+                    siteSettings = newSettings;
+                    applySiteSettings();
+                    renderCoupons(activeFilter);
+                    showToast("Foto e links atualizados (prévia)!");
+                }
+            } catch (err) {
+                console.error("Erro ao salvar configurações:", err);
+                showToast("Erro ao salvar configurações.");
+            }
+        });
+
+        /* ============ FIREBASE ============ */
+        async function initFirebase() {
+            let activeConfig = null;
+            if (typeof __firebase_config !== "undefined" && __firebase_config) {
+                try { activeConfig = JSON.parse(__firebase_config); } catch (e) { console.error(e); }
+            } else if (USER_FIREBASE_CONFIG.apiKey && USER_FIREBASE_CONFIG.apiKey !== "COLE_SUA_API_KEY_AQUI") {
+                activeConfig = USER_FIREBASE_CONFIG;
+            }
+            if (!activeConfig) {
+                adminStorageStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-400"></span><span>Modo Prévia (cole a chave do Firebase para salvar online)</span>`;
+                return;
+            }
+            try {
+                const app = initializeApp(activeConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+
+                if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+                    const cred = await signInWithCustomToken(auth, __initial_auth_token);
+                    currentUser = cred.user;
+                } else {
+                    const cred = await signInAnonymously(auth);
+                    currentUser = cred.user;
+                }
+                if (!currentUser) return;
+                isCloudReady = true;
+                adminStorageStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>Conectado • Alterações salvas em tempo real</span>`;
+
+                const settingsRef = doc(db, "artifacts", appId, "public", "data", "settings", "siteConfig");
+                onSnapshot(settingsRef, (snap) => {
+                    if (snap.exists()) {
+                        const data = snap.data();
+                        siteSettings = {
+                            ...DEFAULT_SETTINGS, ...data,
+                            stores: { ...DEFAULT_SETTINGS.stores, ...(data.stores || {}) }
+                        };
+                        applySiteSettings();
+                        renderCoupons(activeFilter);
+                    }
+                }, (err) => console.error("Erro settings:", err));
+
+                const couponsRef = collection(db, "artifacts", appId, "public", "data", "coupons");
+                onSnapshot(couponsRef, (snapshot) => {
+                    const loaded = [];
+                    snapshot.forEach(docSnap => loaded.push({ id: docSnap.id, ...docSnap.data() }));
+                    loaded.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+                    coupons = loaded;
+                    renderCoupons(activeFilter);
+                    renderAdminCouponsList();
+                }, (err) => console.error("Erro coupons:", err));
+            } catch (err) {
+                console.error("Erro Firebase:", err);
+                adminStorageStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-rose-400"></span><span>Erro ao conectar (verifique a chave)</span>`;
+            }
+        }
+
+        /* ============ EXTRAS ============ */
+        document.getElementById("share-whatsapp").addEventListener("click", () => {
+            const shareText = encodeURIComponent("💖 Olha esse grupo de cupons e promoções diárias da Avon, Natura, O Boticário e Eudora — Esquadrão das Cheirosas! " + window.location.href);
+            window.open(`https://wa.me/?text=${shareText}`, "_blank", "noopener,noreferrer");
+        });
+
+        document.getElementById("share-copy-link").addEventListener("click", () => {
+            if (copyToClipboard(window.location.href)) showToast("Link copiado!");
+        });
+
+        const cookieBanner = document.getElementById("cookie-banner");
+        const dismissCookie = () => cookieBanner.classList.add("hidden");
+        document.getElementById("cookie-accept").addEventListener("click", dismissCookie);
+        document.getElementById("cookie-close").addEventListener("click", dismissCookie);
+
+        /* ============ SCROLL: TOP BAR AUTO-HIDE + BOTÃO TOPO ============ */
+        const topBar = document.getElementById("top-bar");
+        const scrollTopBtn = document.getElementById("scroll-top-btn");
+        let lastScrollY = window.scrollY;
+
+        window.addEventListener("scroll", () => {
+            const currentY = window.scrollY;
+
+            // Auto-hide da barra do topo
+            if (currentY > lastScrollY && currentY > 100) {
+                topBar.classList.add("is-hidden");
+            } else if (currentY < lastScrollY || currentY <= 100) {
+                topBar.classList.remove("is-hidden");
+            }
+
+            // Botão voltar ao topo
+            if (currentY > 360) {
+                scrollTopBtn.classList.remove("hidden");
+                scrollTopBtn.classList.add("flex");
+            } else {
+                scrollTopBtn.classList.add("hidden");
+                scrollTopBtn.classList.remove("flex");
+            }
+
+            lastScrollY = currentY;
+        }, { passive: true });
+
+        scrollTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") {
+                if (!modal.classList.contains("hidden")) closeCouponModal();
+                if (!adminLoginModal.classList.contains("hidden")) closeAdminLogin();
+                if (!adminPanelModal.classList.contains("hidden")) closeAdminPanel();
+            }
+        });
+
+        window.addEventListener("hashchange", checkAdminRoute);
+
+        window.addEventListener("DOMContentLoaded", () => {
+            createFloatingHearts();
+            initRevealObserver();
+
+            // Reajusta corações ao redimensionar (redimensiona quantidade mobile/desktop)
+            let resizeTimeout;
+            window.addEventListener("resize", () => {
+                clearTimeout(resizeTimeout);
+                resizeTimeout = setTimeout(() => {
+                    createFloatingHearts();
+                }, 500);
+            });
+
+            const now = new Date();
+            const months = ["JANEIRO","FEVEREIRO","MARÇO","ABRIL","MAIO","JUNHO","JULHO","AGOSTO","SETEMBRO","OUTUBRO","NOVEMBRO","DEZEMBRO"];
+            document.getElementById("current-month-year").textContent = `${months[now.getMonth()]} ${now.getFullYear()}`;
+            document.getElementById("footer-year").textContent = now.getFullYear();
+
+            applySiteSettings();
+            renderCoupons("all");
+            initFirebase();
+            checkAdminRoute();
+        });
+    </script>
+</body>
+  </html>
