@@ -6,7 +6,8 @@
     <title>Esquadrão das Cheirosas — Cupons e Promoções Diárias</title>
     <meta name="description" content="Promoções diárias, cupons de descontos exclusivos da Avon, Natura, O Boticário e Eudora no Grupo VIP Esquadrão das Cheirosas.">
 
-    <script src="./tcss.css"></script>
+    <!-- ✅ CORRIGIDO: CDN do Tailwind (antes era ./tcss.css errado) -->
+    <script src="https://cdn.tailwindcss.com"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -420,7 +421,7 @@
                     <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-black flex items-center justify-center text-lg mb-3 shadow-sm">3</div>
                     <h3 class="font-bold text-slate-900 mb-1.5">Aplique o Código</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">
-                        Na etapa do carrinho, clique em <em>“Possui cupom de desconto?”</em>, cole o código e clique em <strong>APLICAR</strong>.
+                        Na etapa do carrinho, clique em <em>"Possui cupom de desconto?"</em>, cole o código e clique em <strong>APLICAR</strong>.
                     </p>
                 </div>
                 <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100 hover:border-purple-200 hover:bg-purple-50/30 transition">
@@ -854,15 +855,16 @@
             getFirestore, doc, setDoc, addDoc, updateDoc, deleteDoc, onSnapshot, collection
         } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-         const firebaseConfig = {
-  apiKey: "AIzaSyCB38WnYMpHHEYAAUNvhFq2f-11GGtgHoU",
-  authDomain: "rota2d.firebaseapp.com",
-  databaseURL: "https://rota2d-default-rtdb.firebaseio.com",
-  projectId: "rota2d",
-  storageBucket: "rota2d.firebasestorage.app",
-  messagingSenderId: "666041472214",
-  appId: "1:666041472214:web:428c49431d8acc5759e577"
-};
+        // ✅ SUA CHAVE DO FIREBASE (já preenchida)
+        const firebaseConfig = {
+            apiKey: "AIzaSyCB38WnYMpHHEYAAUNvhFq2f-11GGtgHoU",
+            authDomain: "rota2d.firebaseapp.com",
+            databaseURL: "https://rota2d-default-rtdb.firebaseio.com",
+            projectId: "rota2d",
+            storageBucket: "rota2d.firebasestorage.app",
+            messagingSenderId: "666041472214",
+            appId: "1:666041472214:web:428c49431d8acc5759e577"
+        };
 
         const ADMIN_PASSWORD = "cheirosaadmin123";
 
@@ -1027,7 +1029,6 @@
         function applySiteSettings() {
             if (siteSettings.welcomePhotoUrl) welcomePhotoImg.src = siteSettings.welcomePhotoUrl;
 
-            // Aplica links do WhatsApp diferenciados por tipo
             document.querySelectorAll("[data-whatsapp-link]").forEach(el => {
                 const type = el.getAttribute("data-whatsapp-link") || "vip";
                 el.setAttribute("href", getWhatsAppUrl(type));
@@ -1047,7 +1048,6 @@
 
         function renderCoupons(filterBrand = activeFilter) {
             activeFilter = filterBrand;
-            // Filtra ocultos
             const visibleCoupons = coupons.filter(c => !c.hidden);
             const filtered = filterBrand === "all"
                 ? visibleCoupons
@@ -1343,7 +1343,6 @@
         });
 
         adminCouponsList.addEventListener("click", async (e) => {
-            // Toggle hidden rápido
             const toggleBtn = e.target.closest("[data-admin-toggle]");
             if (toggleBtn) {
                 const id = toggleBtn.getAttribute("data-admin-toggle");
@@ -1445,8 +1444,9 @@
             let activeConfig = null;
             if (typeof __firebase_config !== "undefined" && __firebase_config) {
                 try { activeConfig = JSON.parse(__firebase_config); } catch (e) { console.error(e); }
-            } else if (USER_FIREBASE_CONFIG.apiKey && USER_FIREBASE_CONFIG.apiKey !== "COLE_SUA_API_KEY_AQUI") {
-                activeConfig = USER_FIREBASE_CONFIG;
+            } else if (firebaseConfig.apiKey && firebaseConfig.apiKey !== "COLE_SUA_API_KEY_AQUI") {
+                // ✅ CORRIGIDO: era USER_FIREBASE_CONFIG, agora firebaseConfig
+                activeConfig = firebaseConfig;
             }
             if (!activeConfig) {
                 adminStorageStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-400"></span><span>Modo Prévia (cole a chave do Firebase para salvar online)</span>`;
@@ -1519,14 +1519,12 @@
         window.addEventListener("scroll", () => {
             const currentY = window.scrollY;
 
-            // Auto-hide da barra do topo
             if (currentY > lastScrollY && currentY > 100) {
                 topBar.classList.add("is-hidden");
             } else if (currentY < lastScrollY || currentY <= 100) {
                 topBar.classList.remove("is-hidden");
             }
 
-            // Botão voltar ao topo
             if (currentY > 360) {
                 scrollTopBtn.classList.remove("hidden");
                 scrollTopBtn.classList.add("flex");
@@ -1554,7 +1552,6 @@
             createFloatingHearts();
             initRevealObserver();
 
-            // Reajusta corações ao redimensionar (redimensiona quantidade mobile/desktop)
             let resizeTimeout;
             window.addEventListener("resize", () => {
                 clearTimeout(resizeTimeout);
@@ -1575,4 +1572,4 @@
         });
     </script>
 </body>
-  </html>
+                </html>
